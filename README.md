@@ -27,7 +27,7 @@ These are **practice labs**, not production frameworks. Each track is ordered fr
 | [Cloud & Kubernetes](#4-cloud-kubernetes--containers) | Docker, K8s, operators | 5 + demos |
 | [Terraform & IaC](#5-terraform--infrastructure-as-code) | Infra as code (OCI / Azure / AWS ideas) | 3 + demos |
 | [CI/CD](#6-cicd) | GitHub Actions, pipelines | 2 + |
-| [AI & Agents](#7-ai--agents--mcp) | MCP, agents, Redis+AI | 4 |
+| [AI & Agents](#7-ai--agents--mcp) | MCP, agents, Redis+AI | 5 |
 | [Oracle Linux & systems](#oracle-linux--systems) | OL tutorials, UEK, containers, QEMU, VPN | curated |
 | [Systems & fun projects](#8-systems--side-projects) | Raspberry Pi, VPN, VB | 5 |
 | [Organizations review](#organizations-review--all-github-orgs) | Every org you belong to + cleanup notes | 7 orgs |
@@ -210,6 +210,7 @@ Official operator docs: [oracle/oracle-database-operator](https://github.com/ora
 | 1 | [agenterm](https://github.com/saurabhahuja71/agenterm) — *Terminal AI agent + MCP client* | Intermediate | Ollama/OpenAI TUI, tools | README ready |
 | 2 | [agentic-ai-sample](https://github.com/saurabhahuja71/agentic-ai-sample) — *LangChain ReAct agent* | Intermediate | OpenAI + Tavily search loop | README ready |
 | 3 | [workshop-redis-ai](https://github.com/saurabhahuja71/workshop-redis-ai) — *Redis vector search & RAG* | Intermediate | Hybrid search, semantic cache, guardrails | README ready |
+| 4 | [RAG-in-Action](https://github.com/saurabhahuja71/RAG-in-Action) — *Building trustworthy RAG applications* | Intermediate | LangChain, embeddings, Chroma, Ollama, retrieval evaluation | README ready |
 
 ## Oracle Linux & systems
 
